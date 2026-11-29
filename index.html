@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#29231b">
-  <title>Rattenoverlast Haarlem melden | Rattenvanger van Haarlem</title>
-  <meta name="description" content="Help rattenoverlast in Haarlem zichtbaar te maken. Doe een officiële melding en registreer je waarneming.">
+  <title>Rattenoverlast Haarlem melden | Rattenvanger</title>
+  <meta name="description" content="Ratten gezien in Haarlem? Meld ratten, keutels of holen op de rattenkaart. Lees hoe je rattenoverlast officieel meldt bij Spaarnelanden en help de buurt.">
   <meta name="google-site-verification" content="S5P2jkBXrHul4EJ-EjP6C4_c_9X1AeRYWE1wg3ZCotU" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -2492,17 +2492,28 @@ try {
         es:"Consulta los avisos sobre ratas en Haarlem y envía tu propio aviso."
       };
       const homepageTitles = {
-        nl: "Rattenoverlast Haarlem melden | Rattenvanger van Haarlem",
-        en: "Report rat problems in Haarlem | Rat Watch Haarlem",
-        pl: "Zgłoś problem szczurów w Haarlem | Inicjatywa przeciw szczurom w Haarlem",
-        tr: "Haarlem'de fare sorununu bildirin | Haarlem Fare Takip Girişimi",
-        ar: "الإبلاغ عن مشكلة الجرذان في هارلم | مراقبة الجرذان في هارلم",
-        so: "Ka warbixi dhibaatada jiirka ee Haarlem | La-socodka Jiirka Haarlem",
-        es: "Denunciar problemas de ratas en Haarlem | Iniciativa contra las ratas de Haarlem"
+        nl: "Rattenoverlast Haarlem melden | Rattenvanger",
+        en: "Report rats in Haarlem | Rat map & local help",
+        pl: "Zgłoś szczury w Haarlem | Mapa i pomoc",
+        tr: "Haarlem’de fare bildir | Harita ve yardım",
+        ar: "الإبلاغ عن الجرذان في هارلم | خريطة ومساعدة",
+        so: "Ka warbixi jiirka Haarlem | Khariidad iyo caawimo",
+        es: "Avisar sobre ratas en Haarlem | Mapa y ayuda"
+      };
+      const homepageDescriptions = {
+        nl: "Ratten gezien in Haarlem? Meld ratten, keutels of holen op de rattenkaart. Lees hoe je rattenoverlast officieel meldt bij Spaarnelanden en help de buurt.",
+        en: "Seen rats in Haarlem? Add rats, droppings or burrows to the rat map. Find out how to report rat problems to Spaarnelanden and help your neighbourhood.",
+        pl: "Widzisz szczury w Haarlem? Zgłoś szczury, odchody lub nory na mapie. Sprawdź, jak zgłosić problem do Spaarnelanden i pomóc sąsiadom.",
+        tr: "Haarlem’de fare mi gördünüz? Fareleri, dışkılarını veya yuvalarını haritaya bildirin. Spaarnelanden’e nasıl resmî bildirim yapacağınızı öğrenin.",
+        ar: "هل رأيت جرذانًا في هارلم؟ أبلغ عن الجرذان أو فضلاتها أو جحورها على الخريطة. تعرّف على كيفية تقديم بلاغ رسمي إلى Spaarnelanden.",
+        so: "Jiir ma ku aragtay Haarlem? Khariidadda ku soo sheeg jiirka, saxaradiisa ama godadkiisa. Baro sida cabasho rasmi ah loogu gudbiyo Spaarnelanden.",
+        es: "¿Has visto ratas en Haarlem? Añade ratas, excrementos o madrigueras al mapa. Descubre cómo informar oficialmente del problema a Spaarnelanden."
       };
       function applyReportLanguage(code) {
         const t = reportTranslations[code] || reportTranslations.nl;
         document.title = homepageTitles[code] || homepageTitles.nl;
+        const descriptionMeta = document.querySelector('meta[name="description"]');
+        if (descriptionMeta) descriptionMeta.setAttribute("content", homepageDescriptions[code] || homepageDescriptions.nl);
         const report = document.getElementById("page-report");
         const rtl = code === "ar";
         document.documentElement.lang = code;
