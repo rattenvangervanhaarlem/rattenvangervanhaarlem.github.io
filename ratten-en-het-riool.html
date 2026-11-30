@@ -58,6 +58,7 @@
       box-shadow: 0 5px 24px rgba(40,35,25,.035);
     }
 
+    h1,
     h2 {
       margin: 0 0 14px;
       font-size: clamp(23px, 4vw, 30px);
@@ -397,7 +398,7 @@ footer.rvh-footer .rvh-footer-meta>span:last-child{color:var(--muted)!important}
   <div class="wrap">
     <main>
       <section>
-        <h2>Ratten en het riool</h2>
+        <h1>Ratten en het riool</h1>
         <p>Ratten leven vaak in het riool en gebruiken beschadigde buizen of openingen om boven de grond te komen — op straat én soms zelfs in huis.</p>
 
         <div class="photo-grid">
@@ -606,7 +607,7 @@ const apply=lang=>{
  document.documentElement.lang=lang; document.documentElement.dir=lang==="ar"?"rtl":"ltr";
  document.title=t.title+" — Rattenvanger van Haarlem";
  document.querySelector('meta[name="description"]').content=t.intro;
- document.querySelector("main h2").textContent=t.title;
+ document.querySelector("main h1").textContent=t.title;
  document.querySelector("main section > p").textContent=t.intro;
  document.querySelectorAll(".photo-caption").forEach((x,i)=>x.innerHTML=t.captions[i]);
  document.querySelectorAll(".photo-card img").forEach((x,i)=>x.alt=t.alt[i]);
