@@ -93,6 +93,7 @@
       box-shadow: 0 5px 24px rgba(40,35,25,.035);
     }
 
+    h1,
     h2 {
       margin: 0 0 14px;
       font-size: clamp(23px, 4vw, 30px);
@@ -951,7 +952,7 @@ footer.rvh-footer .rvh-footer-initiative{text-align:right!important}
   <div class="wrap">
     <main>
       <section id="page-report">
-        <h2>Rattenoverlast melden in Haarlem</h2>
+        <h1>Rattenoverlast melden in Haarlem</h1>
         <div class="reporting-fatigue-banner" role="note">Meld iedere keer opnieuw!</div>
 
         <div class="choice-panel choice-panel-full">
@@ -2536,7 +2537,7 @@ try {
         const privacyNavLabels={nl:"Informatie & privacy",en:"Information & privacy",ar:"المعلومات والخصوصية",so:"Macluumaad & asturnaan",tr:"Bilgi ve gizlilik",pl:"Informacje i prywatność",es:"Información y privacidad"};
         if(nav[4]) nav[4].textContent=privacyNavLabels[code]||privacyNavLabels.nl;
         const set = (sel,val,html=false) => { const el=report.querySelector(sel); if(el) html ? el.innerHTML=val : el.textContent=val; };
-        set("h2",t.report); set(".reporting-fatigue-banner",t.reminder); set(".choice-intro",t.intro);
+        set("h1",t.report); set(".reporting-fatigue-banner",t.reminder); set(".choice-intro",t.intro);
         set(".choice-official h3",t.officialTitle); set(".choice-official > strong",t.officialLead,true);
         report.querySelectorAll(".arrow-step").forEach((el,i)=>{ if(t.steps[i]) el.innerHTML=t.steps[i]; });
         set(".choice-official > p",t.freeHelp);
