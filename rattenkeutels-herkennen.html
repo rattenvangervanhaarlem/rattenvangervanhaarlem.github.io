@@ -58,6 +58,7 @@
       box-shadow: 0 5px 24px rgba(40,35,25,.035);
     }
 
+    h1,
     h2 {
       margin: 0 0 14px;
       font-size: clamp(23px, 4vw, 30px);
@@ -413,7 +414,7 @@ footer.rvh-footer .rvh-footer-meta>span:last-child{color:var(--muted)!important}
   <div class="wrap">
     <main>
       <section>
-        <h2>Rattenkeutels herkennen</h2>
+        <h1>Rattenkeutels herkennen</h1>
         <p>Rattenkeutels zijn een duidelijk spoor om rattenoverlast te herkennen. Kijk vooral naar het formaat en het uiteinde.</p>
 
         <h3>Rattenkeutels (ca. 1,5–2 cm lang)</h3>
@@ -555,7 +556,7 @@ footer.rvh-footer .rvh-footer-meta>span:last-child{color:var(--muted)!important}
         document.querySelector(".site-brand small").textContent = t.tagline;
         document.querySelectorAll(".site-nav a").forEach((el,i)=>el.textContent=t.nav[i]);
         const section = document.querySelector("main section");
-        section.querySelector("h2").textContent=t.title;
+        section.querySelector("h1").textContent=t.title;
         section.querySelector(":scope > p").textContent=t.intro;
         section.querySelector("h3").textContent=t.sub;
         section.querySelectorAll(".photo-caption").forEach((el,i)=>{
